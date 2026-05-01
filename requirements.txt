@@ -1,0 +1,16 @@
+torch
+torchvision
+transformers
+datasets
+accelerate
+sentencepiece
+sacrebleu
+bert-score
+nltk
+pyyaml
+pillow
+streamlit
+numpy
+tqdm
+pycocoevalcap
+pytest
